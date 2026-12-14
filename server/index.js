@@ -15,8 +15,8 @@ const morgan = require('morgan');
 app.use(cors({
   origin: [
     'http://localhost:5173',
-    'https://mern-book-store-client.vercel.app',
-    'https://bookstore.nishantpatil.me',
+    // 'https://mern-book-store-client.vercel.app',
+    // 'https://bookstore.nishantpatil.me',
     'https://vignesh-online-bookstore.vercel.app'
   ],
   methods: ['GET', 'POST', 'PUT', 'DELETE'],

@@ -18,7 +18,7 @@ const Wishlist = () => {
       setError('');
 
       const response = await fetch(
-        'http://localhost:5000/api/v1/wishlist',
+        'https://online-bookstore-9kw3.onrender.com/api/v1/wishlist',
         {
           headers: {
             Authorization: `Bearer ${token}`,
@@ -53,7 +53,7 @@ const Wishlist = () => {
   const handleRemove = async (wishlistId) => {
     try {
       const response = await fetch(
-        `http://localhost:5000/api/v1/wishlist/${wishlistId}`,
+        `https://online-bookstore-9kw3.onrender.com/api/v1/wishlist/${wishlistId}`,
         {
           method: 'DELETE',
           headers: {

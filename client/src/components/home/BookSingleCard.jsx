@@ -29,7 +29,7 @@ const BookSingleCard = ({ book }) => {
     const fetchRating = async () => {
       try {
         const response = await fetch(
-          `http://localhost:5000/api/v1/reviews/${book._id}`
+          `https://online-bookstore-9kw3.onrender.com/api/v1/reviews/${book._id}`
         );
 
         const data = await response.json();
@@ -57,7 +57,7 @@ const BookSingleCard = ({ book }) => {
 
       try {
         const response = await fetch(
-          'http://localhost:5000/api/v1/wishlist',
+          'https://online-bookstore-9kw3.onrender.com/api/v1/wishlist',
           {
             headers: {
               Authorization: `Bearer ${token}`,
@@ -104,7 +104,7 @@ const BookSingleCard = ({ book }) => {
       if (isWishlisted) {
         // Remove from wishlist
         const response = await fetch(
-          `http://localhost:5000/api/v1/wishlist/${wishlistItemId}`,
+          `https://online-bookstore-9kw3.onrender.com/api/v1/wishlist/${wishlistItemId}`,
           {
             method: 'DELETE',
             headers: {
@@ -125,7 +125,7 @@ const BookSingleCard = ({ book }) => {
       } else {
         // Add to wishlist
         const response = await fetch(
-          'http://localhost:5000/api/v1/wishlist/add',
+          'https://online-bookstore-9kw3.onrender.com/api/v1/wishlist/add',
           {
             method: 'POST',
             headers: {

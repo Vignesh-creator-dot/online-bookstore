@@ -49,7 +49,7 @@ const ShowBook = () => {
 
       try {
         const resp = await axios.get(
-          `http://localhost:5000/api/v1/book/${id}`
+          `https://online-bookstore-9kw3.onrender.com/api/v1/book/${id}`
         );
 
         setBook(resp.data.data);

@@ -31,7 +31,7 @@ const DeleteBook = () => {
         setLoading(true);
 
         const response = await axios.get(
-          `http://localhost:5000/api/v1/book/${id}`
+          `https://online-bookstore-9kw3.onrender.com/api/v1/book/${id}`
         );
 
         setBook(response.data.data);
@@ -55,7 +55,7 @@ const DeleteBook = () => {
       setError('');
 
       const response = await axios.delete(
-        `http://localhost:5000/api/v1/delete/${id}`,
+        `https://online-bookstore-9kw3.onrender.com/api/v1/delete/${id}`,
         {
           headers: {
             Authorization: `Bearer ${localStorage.getItem('token')}`,

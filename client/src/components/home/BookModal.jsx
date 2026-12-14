@@ -23,7 +23,7 @@ const BookModal = ({ book, onClose }) => {
     const fetchRating = async () => {
       try {
         const response = await fetch(
-          `http://localhost:5000/api/v1/reviews/${book._id}`
+          `https://online-bookstore-9kw3.onrender.com/api/v1/reviews/${book._id}`
         );
 
         const data = await response.json();

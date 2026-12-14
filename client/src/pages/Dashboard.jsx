@@ -36,7 +36,7 @@ const Dashboard = () => {
         const token = localStorage.getItem('token');
 
         const response = await fetch(
-          'http://localhost:5000/api/v1/admin/stats',
+          'https://online-bookstore-9kw3.onrender.com/api/v1/admin/stats',
           {
             headers: {
               Authorization: `Bearer ${token}`

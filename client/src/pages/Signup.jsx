@@ -32,7 +32,7 @@ const Signup = () => {
       setLoading(true);
 
       const res = await axios.post(
-        'http://localhost:5000/api/v1/auth/signup',
+        'https://online-bookstore-9kw3.onrender.com/api/v1/auth/signup',
         formData
       );
 

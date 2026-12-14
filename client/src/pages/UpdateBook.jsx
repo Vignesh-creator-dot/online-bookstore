@@ -43,7 +43,7 @@ const UpdateBook = () => {
         setLoading(true);
 
         const response = await axios.get(
-          `http://localhost:5000/api/v1/book/${id}`
+          `https://online-bookstore-9kw3.onrender.com/api/v1/book/${id}`
         );
 
         const book = response.data.data;
@@ -101,7 +101,7 @@ const UpdateBook = () => {
       };
 
       const response = await axios.put(
-        `http://localhost:5000/api/v1/update/${id}`,
+        `https://online-bookstore-9kw3.onrender.com/api/v1/update/${id}`,
         data,
         {
           headers: {

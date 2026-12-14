@@ -20,7 +20,7 @@ const ReviewSection = ({ bookId }) => {
       setError('');
 
       const response = await fetch(
-        `http://localhost:5000/api/v1/reviews/${bookId}`
+        `https://online-bookstore-9kw3.onrender.com/api/v1/reviews/${bookId}`
       );
 
       const data = await response.json();
@@ -62,7 +62,7 @@ const ReviewSection = ({ bookId }) => {
       setSubmitting(true);
 
       const response = await fetch(
-        `http://localhost:5000/api/v1/reviews/${bookId}`,
+        `https://online-bookstore-9kw3.onrender.com/api/v1/reviews/${bookId}`,
         {
           method: 'POST',
           headers: {
